@@ -64,7 +64,7 @@ For best results, use high-resolution landscape photographs with a 16:9 aspect r
 Run:
 
 ```bash
-python photo_calendar.py
+python photo-calendar.py
 ```
 
 The generated wallpapers will be saved in `wallpapers/`.
@@ -74,24 +74,24 @@ The generated wallpapers will be saved in `wallpapers/`.
 Choose a different resolution:
 
 ```bash
-python photo_calendar.py --size 3840x2160
+python photo-calendar.py --size 3840x2160
 ```
 
 Move the calendar to the top-left corner:
 
 ```bash
-python photo_calendar.py --position top-left
+python photo-calendar.py --position top-left
 ```
 
 Specify custom input and output directories:
 
 ```bash
-python photo_calendar.py --photos ./photos --out ./wallpapers
+python photo-calendar.py --photos ./photos --out ./wallpapers
 ```
 
 ## Customization
 
-You can customize the visual appearance by modifying the parameters in `photo_calendar.py`:
+You can customize the visual appearance by modifying the parameters in `photo-calendar.py`:
 
 - Calendar panel transparency and background color
 - Calendar position and dimensions
